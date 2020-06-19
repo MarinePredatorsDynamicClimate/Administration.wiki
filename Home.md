@@ -1,1 +1,9 @@
-Welcome to the Administration wiki!
+Welcome to the MarinePredators project wiki.
+
+Please closely follow these conventions for all activities within the project repos:
+[[Development Guide Documentation]]
+
+Bi-weekly Activity Reports:
+* [[Predators|Predators Activity]]
+* [[Sea ice|Sea ice Activity]]
+* [[Data Management|Data Management Activity]]
