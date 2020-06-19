@@ -1,4 +1,4 @@
-ICEBERG uses git-flow as development and branching model, with some simplifications. A nice interactive introduction in Git can be found at https://learngitbranching.js.org/
+We use git-flow as development and branching model, with some simplifications. A nice interactive introduction in Git can be found at https://learngitbranching.js.org/
 Development
 
 All development (i.e. commits to git) should be related to an issue or Pull Request Any active development is done to branches based on the Branch Naming procedure described below. When they are stable and tested, a Pull request is created towards the devel branch. At least one reviewer should check the Pull Request, before it is merged. Github allows protecting branches from direct commits. The master branch should be protected and commits should happen only through approved Pull Requests with at least one reviewer accepting.
