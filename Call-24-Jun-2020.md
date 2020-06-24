@@ -1,0 +1,6 @@
+- briefly update budget timeline: Uncertain right now as no $ have been received from NASA yet, but ASA we get the $$ at WHOI we can process sub-award paper. It usually take a month if everything goes smoothly.
+- discussion covariates: sea ice mean and variability (Laura) and ecosystems drivers mean and variability (Matt) / it will make sense to do the covariate ASAP as we can start the population analysis with Adelie penguins ASA the post-doc is here, and given the amount of previous work, it should don’t take long for the post-doc to be able to start including covariates in teh model (?) 
+- discussion of the krill model 
+- discussion on How do the metrics change over the 21C – both mean state, variability, and mechanisms driving variability.
+This is not an easy question as the spatial scales between observations and climate model grids do not match. So we need to see if we use covariate in biological models at the grid scale of climate models OR if we use covariates at the scale relevant for biological processes but then develop downscaled methods to obtain climate forecasts at the relevant biological spatial scales. 
+- perhaps schedule a  tutorial on how to manage workflow, and how best to use all these chat tools by Matt?
