@@ -6,4 +6,5 @@ Please closely follow these conventions for all activities within the project re
 Bi-weekly Activity Reports:
 * [[Predators|Predators Activity]]
 * [[Sea ice|Sea ice Activity]]
-* [[Data Management|Data Management Activity]]
+* [[Krill|Krill Activity]]
+* [[Data and Workflows|Data and Workflows Activity]]
