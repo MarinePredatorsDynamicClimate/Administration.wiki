@@ -1,5 +1,6 @@
 * [[Home|home]]
 * [[All Hands Meetings|All Hands Meetings]]
+* [[Predator Meetings|Predator Meetings]]
 * [[Predators|Predators Activity]]
 * [[Sea Ice|Sea Ice Activity]]
 * [[Krill|Krill Activity]]
