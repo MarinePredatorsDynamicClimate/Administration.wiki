@@ -1,0 +1,2 @@
+- Brief review of the discussion by the predator sub-group
+- Michelle presentation on seal modelling and survey work
