@@ -1,0 +1,2 @@
+- [Go over covariates spreadsheet](https://docs.google.com/spreadsheets/d/1eONzjopwu1P0RkaRcZQHwwpfvy8ZNvcUiTEgBg9r6lw/edit?usp=sharing)
+- Kristen presentation
