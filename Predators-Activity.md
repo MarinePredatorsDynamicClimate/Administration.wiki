@@ -1,5 +1,8 @@
-# **9 SEPT 2020**
-* The predator sub-group discussed the updating of the emporer penguin dataset
+# **16 SEPT 2020**
+* The predator sub-group discussed the updating of the emperor penguin dataset
+* Heather and Chris have been working on updating the MAPPPD database
+* Heather/Chris/Emma discussed the error models for the updated version of the Adelie model
+* Post-doc search continues
 
 # **15 JULY 2020**
 * The predator sub-group had a really productive meeting, the highlights of which were reported back in Zulip. 
