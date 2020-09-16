@@ -1,3 +1,6 @@
+# **9 SEPT 2020**
+* The predator sub-group discussed the updating of the emporer penguin dataset
+
 # **15 JULY 2020**
 * The predator sub-group had a really productive meeting, the highlights of which were reported back in Zulip. 
 * Michelle and I have been discussing imagery tasking for the next season, though there are some details remaining to be worked out.
